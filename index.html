@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <title>Frontend Mentor | Interactive rating component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+</head>
+<body>
+  <main>
+    <section class="main__section--principal">
+      <img src="images/icon-star.svg" alt="Estrela">
+      <h1>How did we do?</h1>
+      <p>Please let us know how we did with your support <br> request. All feedback is appreciated 
+      to help us improve our offering!</p>
+      <div id="main__section--avaliacao">
+        <button class="div__button--avaliacao" id="botao1" onclick="avaliBotoes(1)">1</button>
+        <button class="div__button--avaliacao" id="botao2" onclick="avaliBotoes(2)">2</button>
+        <button class="div__button--avaliacao" id="botao3" onclick="avaliBotoes(3)">3</button>
+        <button class="div__button--avaliacao" id="botao4" onclick="avaliBotoes(4)">4</button>
+        <button class="div__button--avaliacao" id="botao5" onclick="avaliBotoes(5)">5</button>
+      </div>
+      <div id="resultado_avaliacao"></div>
+      <div>
+        <button onclick="avaliaResultado()" ondblclick="mostraResultado()" id="main__section--enviar">Submit</button>
+      </div>
+    </section>
+  </main>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="https://github.com/Mktk11">Maykon Robert</a>.
+  </div>
+</body>
+</html>

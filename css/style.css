@@ -1,0 +1,114 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.attribution { 
+    background-color: white;
+    font-size: 11px; text-align: center; 
+    height: 50px;
+}
+.attribution a { 
+    color: black; 
+}
+:root{
+    --cor-dos-botoes-numerados: gray;
+    --cor-do-botao-enviar:hsl(25, 97%, 53%);
+    --cor-de-fundo-painel:hsl(213, 19%, 18%);
+    --cor-de-fundo-body:hsl(216, 12%, 8%);
+}
+body{
+    background-color: var(--cor-de-fundo-body);
+    overflow-y: hidden;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 270px auto;
+}
+.main__section--principal img{
+    margin-bottom: 15px;
+    border-radius: 50%;
+    border: 1px solid var(--cor-dos-botoes-numerados);
+    padding: 5px;
+    background-color: var(--cor-de-fundo-painel);
+}
+.main__section--principal{
+    /*background-color: var(--cor-de-fundo-painel);*/
+    background: linear-gradient(var(--cor-de-fundo-painel),var(--cor-de-fundo-body));
+    width: 350px;
+    border: 1px solid var(--cor-de-fundo-painel);
+    border-radius: 20px;
+    color: white;
+    padding: 40px;
+}
+.main__section--principal p{
+    color: var(--cor-dos-botoes-numerados);
+}
+.main__section--principal h1{
+    margin-bottom: 20px;
+}
+#main__section--avaliacao{
+    display: grid;
+    grid-template-columns: 20% 20% 20% 20% 20%;
+}
+.div__button--avaliacao{
+    border-radius: 50%;
+    width: 50px;
+    height: 40px;
+    color: var(--cor-dos-botoes-numerados);
+    margin-top: 20px;
+    margin-right:1.5%;
+    background-color: var(--cor-de-fundo-painel);
+    box-shadow: 1.5px 1.5px 1.5px var(--cor-de-fundo-body);
+    border: none;
+}
+.div__button--avaliacao:hover{
+    background-color: var(--cor-do-botao-enviar);
+    color: black;
+    cursor: pointer;
+
+}
+#main__section--enviar{
+    margin-top: 20px;
+    width: 270px;
+    background-color: var(--cor-do-botao-enviar);
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    cursor: pointer;
+    
+}
+#resultado_avaliacao{
+    text-align: center;
+    background-color: hsl(212, 16%, 23%);
+    border-radius: 8px;
+    width: 80%;
+    margin: 15px auto auto auto;
+    color: var(--cor-do-botao-enviar);
+}
+
+/* Tela de agradecimento */
+
+#section--principal{
+    text-align: center;
+}
+#section--principal img{
+    border: none;
+    border-radius: 0px;
+    padding-bottom: 5%;
+}
+.nota-exibida{
+    display: grid;
+    margin: 0px auto;
+    border-radius: 8px;
+    width: 65%;
+    text-align: center;
+    background-color: var(--cor-de-fundo-painel);
+    margin-top: 5%;
+    margin-bottom: 15%;
+}
+.nota-exibida > p{
+     color: var(--cor-do-botao-enviar);
+}
